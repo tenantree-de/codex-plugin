@@ -1,0 +1,31 @@
+{
+  "name": "tenantree",
+  "version": "0.1.0",
+  "description": "Connects Codex to tenantree: administration of SAP BTP landscapes with approval and audit.",
+  "author": {
+    "name": "Sandner Consulting",
+    "email": "kontakt@tenantree.de",
+    "url": "https://tenantree.de"
+  },
+  "homepage": "https://tenantree.de/plugin.html",
+  "license": "LicenseRef-Proprietary",
+  "keywords": ["sap", "btp", "mcp", "administration", "integration-suite"],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "tenantree",
+    "shortDescription": "SAP BTP administration with approval and audit",
+    "longDescription": "Work with the SAP BTP subaccounts assigned to you in the Tenantree-Portal (portal.tenantree.de). Every change is presented as a plan, approved by you in the browser and recorded in the audit log.",
+    "developerName": "Sandner Consulting",
+    "category": "Productivity",
+    "capabilities": ["Interactive", "Read", "Write"],
+    "websiteURL": "https://tenantree.de",
+    "defaultPrompt": [
+      "Show my SAP BTP landscapes in tenantree",
+      "Which certificates expire in the next 30 days?",
+      "Give me an overview of the active subaccount"
+    ],
+    "composerIcon": "./assets/logo.png",
+    "logo": "./assets/logo.png"
+  }
+}

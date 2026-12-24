@@ -1,0 +1,20 @@
+{
+  "name": "tenantree",
+  "interface": {
+    "displayName": "tenantree"
+  },
+  "plugins": [
+    {
+      "name": "tenantree",
+      "source": {
+        "source": "local",
+        "path": "./plugins/tenantree"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

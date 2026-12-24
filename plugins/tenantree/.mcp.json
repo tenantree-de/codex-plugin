@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "tenantree": {
+      "type": "http",
+      "url": "https://portal.tenantree.de/mcp",
+      "tool_timeout_sec": 300
+    }
+  }
+}
